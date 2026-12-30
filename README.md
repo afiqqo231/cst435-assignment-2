@@ -6,6 +6,7 @@ Word count with PySpark on a Spark standalone cluster in Azure.
 
 - `azure_job.py`: counts the words in `big.txt` and prints the 10 most common, the machines that ran the job, and how long it took.
 - `big.txt`: input text (~487MB). It is *The Wealth of Nations* from Project Gutenberg repeated 200 times. Stored with Git LFS.
+- `make_big.py`: builds `big.txt` by writing `book.txt` (the Gutenberg text, not included) 200 times.
 
 ## Setup
 
